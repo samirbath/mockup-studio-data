@@ -816,7 +816,11 @@
       "thumb": "backgrounds/_thumbs/fond_11.jpg"
     }
   ],
-  "objects": [],
+  "objects": [
+    "id": "ballons", "name": "Ballons", "category": "Ballons", "file": "objects/mongolfiere.png" },
+  { "id": "veicules", "name": "vehicule noir", "category": "vehicules", "file": "objects/noir.png" }
+],
+  ],
   "icons": {
     "provider": "iconoir",
     "package": "iconoir",
