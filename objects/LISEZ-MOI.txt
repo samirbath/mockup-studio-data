@@ -1,0 +1,4 @@
+Deposez ici vos decors en PNG transparent (ballons, guirlandes, panneaux, portes...).
+Puis ajoutez-les dans catalog.json, section "objects" :
+  { "id": "ballon-rouge", "name": "Ballon rouge", "category": "Ballons", "file": "objects/ballon_rouge.png", "thumb": "objects/_thumbs/ballon_rouge.jpg" }
+"thumb" est facultatif (petite vignette JPG) ; sans lui, le PNG lui-meme sert d'apercu.
