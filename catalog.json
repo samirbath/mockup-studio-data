@@ -817,7 +817,6 @@
     }
   ],
   "objects": [
-    "objects": [
   { "id": "vehicule-noir", "name": "Noir", "category": "Véhicules", "file": "objects/veicules/noir.png" },
   { "id": "vehicule-blanche", "name": "Blanche", "category": "Véhicules", "file": "objects/veicules/blanche.png" },
   { "id": "vehicule-noire-qui-roule", "name": "Noire qui roule", "category": "Véhicules", "file": "objects/veicules/noire qui roule.png" },
