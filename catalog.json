@@ -1,0 +1,827 @@
+{
+  "schema": 2,
+  "version": "2026-12-04.1",
+  "urls": {
+    "files": "https://raw.githubusercontent.com/samirbath/mockup-studio-data/main/",
+    "psd": "https://github.com/samirbath/mockup-studio-data/releases/download/data/"
+  },
+  "templates": [
+    {
+      "id": "hanging-tshirt",
+      "name": "T-shirt suspendu",
+      "category": "Vêtements",
+      "type": "mockup",
+      "preview": "previews/hanging_t_shirt_mockup.jpg",
+      "psd": "Hanging_T-Shirt_Mockup.psd",
+      "sizeMB": 60,
+      "dimensions": "3000 × 2000 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du t-shirt",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "T-shirt",
+            "Design"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": [],
+      "tilt": {
+        "min": -25,
+        "max": 25,
+        "pivot": [
+          1498,
+          100
+        ],
+        "targets": [
+          [
+            "Mockup",
+            "Highlights"
+          ],
+          [
+            "Mockup",
+            "Tag"
+          ],
+          [
+            "Mockup",
+            "T-shirt"
+          ],
+          [
+            "Mockup",
+            "Hanger"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "three-flags",
+      "name": "Trois drapeaux",
+      "category": "Signalétique",
+      "type": "mockup",
+      "preview": "previews/three_flags_mockup.jpg",
+      "psd": "Three_Flags_Mockup.psd",
+      "sizeMB": 75,
+      "dimensions": "4000 × 2667 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "d1",
+          "label": "Drapeau 1 (gauche)",
+          "kind": "image",
+          "hint": "Format portrait",
+          "layer": [
+            "Mockup",
+            "Designs",
+            "Design 1"
+          ]
+        },
+        {
+          "id": "d2",
+          "label": "Drapeau 2 (centre)",
+          "kind": "image",
+          "hint": "Format portrait",
+          "layer": [
+            "Mockup",
+            "Designs",
+            "Design 2"
+          ]
+        },
+        {
+          "id": "d3",
+          "label": "Drapeau 3 (droite)",
+          "kind": "image",
+          "hint": "Format portrait",
+          "layer": [
+            "Mockup",
+            "Designs",
+            "Design 3"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "wood-rubber-stamp",
+      "name": "Tampon bois rectangulaire",
+      "category": "Tampons",
+      "type": "mockup",
+      "preview": "previews/wood_rubber_stamp.jpg",
+      "psd": "Wood_Rubber_Stamp.psd",
+      "sizeMB": 30,
+      "dimensions": "2500 × 1875 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "stamp",
+          "label": "Design du tampon",
+          "kind": "image",
+          "hint": "Une seule couleur, fond transparent",
+          "layer": [
+            "Mockup",
+            "Stamp",
+            "Stamp project"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "wooden-stamp",
+      "name": "Cachet rond manche bois",
+      "category": "Tampons",
+      "type": "mockup",
+      "preview": "previews/wooden_stamp_mockup.jpg",
+      "psd": "Wooden_Stamp_Mockup.psd",
+      "sizeMB": 40,
+      "dimensions": "2500 × 1800 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "stamp",
+          "label": "Design du cachet",
+          "kind": "image",
+          "hint": "Format carré, fond transparent",
+          "layer": [
+            "Mockup",
+            "Rubber shape",
+            "Stamp"
+          ],
+          "also": [
+            "Shadow",
+            "Stamp"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "tshirt-mannequin-1",
+      "name": "T-shirt mannequin 1",
+      "category": "Vêtements",
+      "type": "mockup",
+      "preview": "previews/tshirt_mannequin_1.jpg",
+      "psd": "Free_T-Shirt_Mannequin_Mockup_1.psd",
+      "sizeMB": 17,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du t-shirt",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "T-Shirt",
+            "Design"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": [],
+      "tilt": {
+        "min": -30,
+        "max": 30,
+        "pivot": null,
+        "targets": [
+          [
+            "Mockup",
+            "T-Shirt"
+          ]
+        ]
+      },
+      "isolate": {
+        "label": "Objet seul (retirer le mannequin)",
+        "hide": [
+          [
+            "Mannequin"
+          ],
+          [
+            "Mockup",
+            "Mannequin"
+          ],
+          [
+            "Mockup",
+            "Highlights"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tshirt-mannequin-2",
+      "name": "T-shirt mannequin 2",
+      "category": "Vêtements",
+      "type": "mockup",
+      "preview": "previews/tshirt_mannequin_2.jpg",
+      "psd": "Free_T-Shirt_Mannequin_Mockup_2.psd",
+      "sizeMB": 14,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du t-shirt",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "T-Shirt",
+            "Design"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": [],
+      "tilt": {
+        "min": -30,
+        "max": 30,
+        "pivot": null,
+        "targets": [
+          [
+            "Mockup",
+            "T-Shirt"
+          ]
+        ]
+      },
+      "isolate": {
+        "label": "Objet seul (retirer le mannequin)",
+        "hide": [
+          [
+            "Mannequin"
+          ],
+          [
+            "Mockup",
+            "Mannequin"
+          ],
+          [
+            "Mockup",
+            "Highlights"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tshirt-mannequin-3",
+      "name": "T-shirt mannequin 3",
+      "category": "Vêtements",
+      "type": "mockup",
+      "preview": "previews/tshirt_mannequin_3.jpg",
+      "psd": "Free_T-Shirt_Mannequin_Mockup_3.psd",
+      "sizeMB": 26,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du t-shirt",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "T-Shirt",
+            "Design"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": [],
+      "tilt": {
+        "min": -30,
+        "max": 30,
+        "pivot": null,
+        "targets": [
+          [
+            "Mockup",
+            "T-Shirt"
+          ]
+        ]
+      },
+      "isolate": {
+        "label": "Objet seul (retirer le mannequin)",
+        "hide": [
+          [
+            "Mannequin"
+          ],
+          [
+            "Mockup",
+            "Mannequin"
+          ],
+          [
+            "Mockup",
+            "Highlights"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "laying-tshirt",
+      "name": "T-shirt à plat",
+      "category": "Vêtements",
+      "type": "mockup",
+      "preview": "previews/laying_tshirt.jpg",
+      "psd": "Free_Laying_T-Shirt_Mockup.psd",
+      "sizeMB": 111,
+      "dimensions": "4500 × 3000 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du t-shirt",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "T-Shirt",
+            "[YOUR IMAGE HERE]"
+          ],
+          "also": [
+            "[YOUR IMAGE HERE]"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "square-sign-1",
+      "name": "Panneau carré",
+      "category": "Signalétique",
+      "type": "mockup",
+      "preview": "previews/square_sign_1.jpg",
+      "psd": "Square_Sign_Mockup_1.psd",
+      "sizeMB": 39,
+      "dimensions": "4000 × 2667 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "sign",
+          "label": "Design du panneau",
+          "kind": "image",
+          "hint": "Format carré recommandé",
+          "layer": [
+            "Mockup",
+            "Sign",
+            "Sign"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "free-sign",
+      "name": "Enseigne 3D sur façade",
+      "category": "Signalétique",
+      "type": "mockup",
+      "preview": "previews/free_sign_mockup.jpg",
+      "psd": "Free_Sign_Mockup.psd",
+      "sizeMB": 49,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "logo",
+          "label": "Logo de l'enseigne",
+          "kind": "logo",
+          "hint": "Logo en aplat, PNG transparent",
+          "layer": [
+            "Mockup",
+            "Logo",
+            "Logo"
+          ],
+          "also": [
+            "Logo"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "tote-1",
+      "name": "Tote bag suspendu 1",
+      "category": "Sacs",
+      "type": "mockup",
+      "preview": "previews/tote_bag_1.jpg",
+      "psd": "Free_Hanging_Tote_Bag_Mockup_1.psd",
+      "sizeMB": 56,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du tote bag",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "Design",
+            "Design"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": [],
+      "tilt": {
+        "min": -20,
+        "max": 20,
+        "pivot": [
+          1500,
+          310
+        ],
+        "targets": [
+          [
+            "Mockup",
+            "Colors"
+          ],
+          [
+            "Mockup",
+            "Bag"
+          ],
+          [
+            "Mockup",
+            "Design"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tote-2",
+      "name": "Tote bag suspendu 2",
+      "category": "Sacs",
+      "type": "mockup",
+      "preview": "previews/tote_bag_2.jpg",
+      "psd": "Free_Hanging_Tote_Bag_Mockup_2.psd",
+      "sizeMB": 52,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du tote bag",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "Design",
+            "Design"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": [],
+      "tilt": {
+        "min": -20,
+        "max": 20,
+        "pivot": [
+          1385,
+          310
+        ],
+        "targets": [
+          [
+            "Mockup",
+            "Colors"
+          ],
+          [
+            "Mockup",
+            "Bag"
+          ],
+          [
+            "Mockup",
+            "Design"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tote-3",
+      "name": "Tote bag suspendu 3",
+      "category": "Sacs",
+      "type": "mockup",
+      "preview": "previews/tote_bag_3.jpg",
+      "psd": "Free_Hanging_Tote_Bag_Mockup_3.psd",
+      "sizeMB": 43,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "design",
+          "label": "Design du tote bag",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "Design",
+            "Design"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": [],
+      "tilt": {
+        "min": -20,
+        "max": 20,
+        "pivot": [
+          1458,
+          395
+        ],
+        "targets": [
+          [
+            "Mockup",
+            "Colors"
+          ],
+          [
+            "Mockup",
+            "Bag"
+          ],
+          [
+            "Mockup",
+            "Design"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "logo-1",
+      "name": "Logo sur papier",
+      "category": "Papeterie",
+      "type": "mockup",
+      "preview": "previews/logo_mockup_1.jpg",
+      "psd": "Logo_Mockup_1.psd",
+      "sizeMB": 61,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "logo",
+          "label": "Logo",
+          "kind": "logo",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "Paper",
+            "Logo"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "logo-2",
+      "name": "Logo sur 3 feuilles",
+      "category": "Papeterie",
+      "type": "mockup",
+      "preview": "previews/logo_mockup_2.jpg",
+      "psd": "Logo_Mockup_2.psd",
+      "sizeMB": 73,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "p1",
+          "label": "Feuille 1 (dessus)",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "Paper",
+            "Logo"
+          ],
+          "also": [
+            "1st page"
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "Feuille 2",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "Paper",
+            "2nd page"
+          ],
+          "also": [
+            "2nd page"
+          ]
+        },
+        {
+          "id": "p3",
+          "label": "Feuille 3",
+          "kind": "image",
+          "hint": "PNG transparent recommandé",
+          "layer": [
+            "Mockup",
+            "Paper",
+            "3rd page"
+          ],
+          "also": [
+            "3rd page"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "pin-1",
+      "name": "Badges 1",
+      "category": "Badges",
+      "type": "mockup",
+      "preview": "previews/pin_button_1.jpg",
+      "psd": "Free_Pin_Button_Mockup_1.psd",
+      "sizeMB": 92,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "pin",
+          "label": "Design du badge",
+          "kind": "image",
+          "hint": "Carré, fond transparent (appliqué à tous les badges)",
+          "layer": [
+            "Mockup",
+            "Pins",
+            "Pin"
+          ],
+          "also": [
+            "Pin"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "pin-2",
+      "name": "Badges 2",
+      "category": "Badges",
+      "type": "mockup",
+      "preview": "previews/pin_button_2.jpg",
+      "psd": "Free_Pin_Button_Mockup_2.psd",
+      "sizeMB": 99,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "pin",
+          "label": "Design du badge",
+          "kind": "image",
+          "hint": "Carré, fond transparent (appliqué à tous les badges)",
+          "layer": [
+            "Mockup",
+            "Pins",
+            "Pin"
+          ],
+          "also": [
+            "Pin"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    },
+    {
+      "id": "pin-3",
+      "name": "Badges 3",
+      "category": "Badges",
+      "type": "mockup",
+      "preview": "previews/pin_button_3.jpg",
+      "psd": "Free_Pin_Button_Mockup_3.psd",
+      "sizeMB": 82,
+      "dimensions": "3000 × 2250 px",
+      "rev": 1,
+      "texts": [],
+      "images": [
+        {
+          "id": "pin",
+          "label": "Design du badge",
+          "kind": "image",
+          "hint": "Carré, fond transparent (appliqué à tous les badges)",
+          "layer": [
+            "Mockup",
+            "Pins",
+            "Pin"
+          ],
+          "also": [
+            "Pin"
+          ]
+        }
+      ],
+      "characters": null,
+      "effects": []
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "fond_01",
+      "name": "Fond 01",
+      "category": "Fonds",
+      "file": "backgrounds/fond_01.png",
+      "thumb": "backgrounds/_thumbs/fond_01.jpg"
+    },
+    {
+      "id": "fond_02",
+      "name": "Fond 02",
+      "category": "Fonds",
+      "file": "backgrounds/fond_02.png",
+      "thumb": "backgrounds/_thumbs/fond_02.jpg"
+    },
+    {
+      "id": "fond_03",
+      "name": "Fond 03",
+      "category": "Fonds",
+      "file": "backgrounds/fond_03.png",
+      "thumb": "backgrounds/_thumbs/fond_03.jpg"
+    },
+    {
+      "id": "fond_04",
+      "name": "Fond 04",
+      "category": "Fonds",
+      "file": "backgrounds/fond_04.png",
+      "thumb": "backgrounds/_thumbs/fond_04.jpg"
+    },
+    {
+      "id": "fond_05",
+      "name": "Fond 05",
+      "category": "Fonds",
+      "file": "backgrounds/fond_05.png",
+      "thumb": "backgrounds/_thumbs/fond_05.jpg"
+    },
+    {
+      "id": "fond_06",
+      "name": "Fond 06",
+      "category": "Fonds",
+      "file": "backgrounds/fond_06.png",
+      "thumb": "backgrounds/_thumbs/fond_06.jpg"
+    },
+    {
+      "id": "fond_07",
+      "name": "Fond 07",
+      "category": "Fonds",
+      "file": "backgrounds/fond_07.png",
+      "thumb": "backgrounds/_thumbs/fond_07.jpg"
+    },
+    {
+      "id": "fond_08",
+      "name": "Fond 08",
+      "category": "Fonds",
+      "file": "backgrounds/fond_08.png",
+      "thumb": "backgrounds/_thumbs/fond_08.jpg"
+    },
+    {
+      "id": "fond_09",
+      "name": "Fond 09",
+      "category": "Fonds",
+      "file": "backgrounds/fond_09.png",
+      "thumb": "backgrounds/_thumbs/fond_09.jpg"
+    },
+    {
+      "id": "fond_10",
+      "name": "Fond 10",
+      "category": "Fonds",
+      "file": "backgrounds/fond_10.png",
+      "thumb": "backgrounds/_thumbs/fond_10.jpg"
+    },
+    {
+      "id": "fond_11",
+      "name": "Fond 11",
+      "category": "Fonds",
+      "file": "backgrounds/fond_11.png",
+      "thumb": "backgrounds/_thumbs/fond_11.jpg"
+    }
+  ],
+  "objects": [],
+  "icons": {
+    "provider": "iconoir",
+    "package": "iconoir",
+    "major": "7",
+    "cdn": "https://cdn.jsdelivr.net/npm/",
+    "api": "https://data.jsdelivr.com/v1/package/npm/"
+  }
+}

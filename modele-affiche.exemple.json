@@ -1,0 +1,138 @@
+{
+  "id": "affiche-exemple",
+  "name": "Affiche exemple",
+  "category": "Affiches",
+  "type": "template",
+  "preview": "previews/affiche_exemple.jpg",
+  "previewRatio": "4/5",
+  "psd": "Affiche_Exemple.psd",
+  "sizeMB": 80,
+  "dimensions": "1080 x 1350 px",
+  "rev": 1,
+  "fonts": [
+    {
+      "name": "Anton-Regular",
+      "label": "Anton",
+      "url": "https://fonts.google.com/specimen/Anton"
+    }
+  ],
+  "texts": [
+    {
+      "id": "titre",
+      "label": "Titre (texte 3D)",
+      "layer": [
+        "Titre 3D",
+        "Texte"
+      ],
+      "so": [
+        "Titre 3D"
+      ],
+      "default": "PRIERE",
+      "maxLength": 24,
+      "hint": "texte situe DANS un objet dynamique : le rendu 3D est conserve"
+    },
+    {
+      "id": "date",
+      "label": "Date",
+      "type": "number",
+      "layer": [
+        "Infos",
+        "Date"
+      ],
+      "default": "12"
+    },
+    {
+      "id": "infos",
+      "label": "Infos",
+      "multiline": true,
+      "layer": [
+        "Infos",
+        "Details"
+      ],
+      "default": "Samedi 18h - Salle A"
+    }
+  ],
+  "images": [
+    {
+      "id": "logo",
+      "label": "Logo",
+      "kind": "logo",
+      "hint": "PNG transparent",
+      "layer": [
+        "Images",
+        "Logo"
+      ]
+    },
+    {
+      "id": "photo1",
+      "label": "Image 1",
+      "kind": "image",
+      "layer": [
+        "Images",
+        "Photo 1"
+      ]
+    },
+    {
+      "id": "photo2",
+      "label": "Image 2",
+      "kind": "image",
+      "layer": [
+        "Images",
+        "Photo 2"
+      ]
+    }
+  ],
+  "characters": {
+    "label": "Personnages",
+    "min": 0,
+    "items": [
+      {
+        "id": "p1",
+        "label": "Personnage 1",
+        "layer": [
+          "Personnages",
+          "P1"
+        ]
+      },
+      {
+        "id": "p2",
+        "label": "Personnage 2",
+        "layer": [
+          "Personnages",
+          "P2"
+        ]
+      },
+      {
+        "id": "p3",
+        "label": "Personnage 3",
+        "layer": [
+          "Personnages",
+          "P3"
+        ]
+      }
+    ]
+  },
+  "effects": [
+    {
+      "id": "fx3d",
+      "label": "Ombre 3D du titre",
+      "layers": [
+        [
+          "Effets",
+          "Ombre 3D"
+        ]
+      ]
+    },
+    {
+      "id": "grain",
+      "label": "Grain / texture",
+      "default": false,
+      "layers": [
+        [
+          "Effets",
+          "Grain"
+        ]
+      ]
+    }
+  ]
+}
